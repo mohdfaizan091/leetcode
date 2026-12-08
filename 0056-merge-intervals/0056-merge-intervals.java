@@ -1,6 +1,5 @@
 class Solution {
     
-    // making object startInterval, endInterval
     class intervalsClass {
         int startInterval;
         int endInterval;
@@ -10,11 +9,10 @@ class Solution {
             this.endInterval = endInterval;
         }
     }
-    // merging interval
+    
     public int[][] merge(int[][] intervals) {
 
         int n = intervals.length;
-
         intervalsClass[] inter = new intervalsClass[n];
 
         for (int i = 0; i < n; i++) {
