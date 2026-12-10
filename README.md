@@ -56,6 +56,7 @@
 | [1816-truncate-sentence](https://github.com/mohdfaizan091/leetcode/tree/main/1816-truncate-sentence/) | Easy |
 | [2047-number-of-valid-words-in-a-sentence](https://github.com/mohdfaizan091/leetcode/tree/main/2047-number-of-valid-words-in-a-sentence/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/mohdfaizan091/leetcode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -189,6 +190,7 @@
 | [2215-find-the-difference-of-two-arrays](https://github.com/mohdfaizan091/leetcode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/mohdfaizan091/leetcode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/mohdfaizan091/leetcode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/mohdfaizan091/leetcode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/mohdfaizan091/leetcode/tree/main/2428-maximum-sum-of-an-hourglass/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mohdfaizan091/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -400,6 +402,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mohdfaizan091/leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/mohdfaizan091/leetcode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/mohdfaizan091/leetcode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/mohdfaizan091/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/mohdfaizan091/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Matrix
@@ -786,6 +789,7 @@
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mohdfaizan091/leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0796-rotate-string](https://github.com/mohdfaizan091/leetcode/tree/main/0796-rotate-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
