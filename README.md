@@ -59,6 +59,7 @@
 | [2047-number-of-valid-words-in-a-sentence](https://github.com/mohdfaizan091/leetcode/tree/main/2047-number-of-valid-words-in-a-sentence/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/mohdfaizan091/leetcode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3983-subsequence-after-one-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -230,6 +231,7 @@
 | [1089-duplicate-zeros](https://github.com/mohdfaizan091/leetcode/tree/main/1089-duplicate-zeros/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mohdfaizan091/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/mohdfaizan091/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
