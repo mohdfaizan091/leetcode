@@ -1,37 +1,13 @@
 class Solution {
     public String makeGood(String s) {
-        if (s.length() == 0) return "";
-        
-        Stack<Character> st = new Stack<>();
-        int n = s.length();
-        
-        for (int i = n - 1; i > 0; i--) {
-            st.push(s.charAt(i));
-        }
-        
         StringBuilder sb = new StringBuilder();
-        sb.append(s.charAt(0));
         
-        while (!st.isEmpty()) {
-            if (sb.length() == 0) {
-                sb.append(st.pop());
+        for (char c : s.toCharArray()) {
+            int len = sb.length();
+            if (len > 0 && Math.abs(sb.charAt(len - 1) - c) == 32) {
+                sb.deleteCharAt(len - 1);
             } else {
-                char last = sb.charAt(sb.length() - 1);
-                char curr = st.peek();
-                
-                if (Character.isUpperCase(last) && Character.isLowerCase(curr) 
-                    && Character.toLowerCase(last) == Character.toLowerCase(curr)) {
-                    sb.deleteCharAt(sb.length() - 1);
-                    st.pop();
-                } 
-                else if (Character.isLowerCase(last) && Character.isUpperCase(curr) 
-                         && Character.toLowerCase(last) == Character.toLowerCase(curr)) {
-                    sb.deleteCharAt(sb.length() - 1);
-                    st.pop();
-                } 
-                else {
-                    sb.append(st.pop());
-                }
+                sb.append(c);
             }
         }
         
