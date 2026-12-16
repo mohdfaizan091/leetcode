@@ -201,6 +201,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/mohdfaizan091/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/mohdfaizan091/leetcode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2352-equal-row-and-column-pairs](https://github.com/mohdfaizan091/leetcode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/mohdfaizan091/leetcode/tree/main/2428-maximum-sum-of-an-hourglass/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mohdfaizan091/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/mohdfaizan091/leetcode/tree/main/2643-row-with-maximum-ones/) | Easy |
@@ -423,6 +424,7 @@
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/mohdfaizan091/leetcode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/mohdfaizan091/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [2352-equal-row-and-column-pairs](https://github.com/mohdfaizan091/leetcode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/mohdfaizan091/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/mohdfaizan091/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Matrix
@@ -449,6 +451,7 @@
 | [1672-richest-customer-wealth](https://github.com/mohdfaizan091/leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/mohdfaizan091/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/mohdfaizan091/leetcode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2352-equal-row-and-column-pairs](https://github.com/mohdfaizan091/leetcode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/mohdfaizan091/leetcode/tree/main/2428-maximum-sum-of-an-hourglass/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/mohdfaizan091/leetcode/tree/main/2643-row-with-maximum-ones/) | Easy |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mohdfaizan091/leetcode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -748,6 +751,7 @@
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/mohdfaizan091/leetcode/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1260-shift-2d-grid](https://github.com/mohdfaizan091/leetcode/tree/main/1260-shift-2d-grid/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/mohdfaizan091/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [2352-equal-row-and-column-pairs](https://github.com/mohdfaizan091/leetcode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
