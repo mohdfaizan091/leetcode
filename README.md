@@ -191,6 +191,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mohdfaizan091/leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1816-truncate-sentence](https://github.com/mohdfaizan091/leetcode/tree/main/1816-truncate-sentence/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/mohdfaizan091/leetcode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/mohdfaizan091/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/mohdfaizan091/leetcode/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mohdfaizan091/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/mohdfaizan091/leetcode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
@@ -362,6 +363,7 @@
 | [0938-range-sum-of-bst](https://github.com/mohdfaizan091/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/mohdfaizan091/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/mohdfaizan091/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/mohdfaizan091/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mohdfaizan091/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mohdfaizan091/leetcode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Backtracking
@@ -443,6 +445,7 @@
 | [1572-matrix-diagonal-sum](https://github.com/mohdfaizan091/leetcode/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/mohdfaizan091/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/mohdfaizan091/leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/mohdfaizan091/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/mohdfaizan091/leetcode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/mohdfaizan091/leetcode/tree/main/2428-maximum-sum-of-an-hourglass/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/mohdfaizan091/leetcode/tree/main/2643-row-with-maximum-ones/) | Easy |
@@ -567,6 +570,7 @@
 | [0994-rotting-oranges](https://github.com/mohdfaizan091/leetcode/tree/main/0994-rotting-oranges/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/mohdfaizan091/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/mohdfaizan091/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/mohdfaizan091/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/mohdfaizan091/leetcode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
