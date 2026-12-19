@@ -38,6 +38,7 @@
 | [0830-positions-of-large-groups](https://github.com/mohdfaizan091/leetcode/tree/main/0830-positions-of-large-groups/) | Easy |
 | [0844-backspace-string-compare](https://github.com/mohdfaizan091/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [0856-score-of-parentheses](https://github.com/mohdfaizan091/leetcode/tree/main/0856-score-of-parentheses/) | Medium |
+| [0890-find-and-replace-pattern](https://github.com/mohdfaizan091/leetcode/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/mohdfaizan091/leetcode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1002-find-common-characters](https://github.com/mohdfaizan091/leetcode/tree/main/1002-find-common-characters/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/mohdfaizan091/leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -156,6 +157,7 @@
 | [0867-transpose-matrix](https://github.com/mohdfaizan091/leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [0881-boats-to-save-people](https://github.com/mohdfaizan091/leetcode/tree/main/0881-boats-to-save-people/) | Medium |
 | [0883-projection-area-of-3d-shapes](https://github.com/mohdfaizan091/leetcode/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
+| [0890-find-and-replace-pattern](https://github.com/mohdfaizan091/leetcode/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/mohdfaizan091/leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0907-sum-of-subarray-minimums](https://github.com/mohdfaizan091/leetcode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0912-sort-an-array](https://github.com/mohdfaizan091/leetcode/tree/main/0912-sort-an-array/) | Medium |
@@ -418,6 +420,7 @@
 | [0781-rabbits-in-forest](https://github.com/mohdfaizan091/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0791-custom-sort-string](https://github.com/mohdfaizan091/leetcode/tree/main/0791-custom-sort-string/) | Medium |
 | [0846-hand-of-straights](https://github.com/mohdfaizan091/leetcode/tree/main/0846-hand-of-straights/) | Medium |
+| [0890-find-and-replace-pattern](https://github.com/mohdfaizan091/leetcode/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mohdfaizan091/leetcode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0997-find-the-town-judge](https://github.com/mohdfaizan091/leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1002-find-common-characters](https://github.com/mohdfaizan091/leetcode/tree/main/1002-find-common-characters/) | Easy |
