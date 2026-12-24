@@ -1,31 +1,24 @@
 class Solution {
     public int findMinFibonacciNumbers(int k) {
-        List<Integer> febo = new ArrayList<>();
-        int a1 = 1;
-        int a2 = 1;
-        febo.add(a1);
-        febo.add(a2);
-        int sum = 0;
+        List<Integer> fib = new ArrayList<>();
 
-        while(sum <= k) {
-            sum = a1 + a2;
-            febo.add(sum);
-            a1 = a2;
-            a2 = sum;
-        }
+        fib.add(1);
+        fib.add(1);
 
-        Stack<Integer> st = new Stack<>();
-        for(int i=0 ; i<febo.size() ; i++) {
-            st.push(febo.get(i));
+        while (true) {
+            int n = fib.size();
+            int next = fib.get(n - 1) + fib.get(n - 2);
+
+            if (next > k) break;
+
+            fib.add(next);
         }
 
         int count = 0;
 
-        while(k != 0) {
-            if(st.peek() > k) {
-                st.pop();
-            } else {
-                k = k - st.pop();
+        for (int i = fib.size() - 1; i >= 0 && k > 0; i--) {
+            if (fib.get(i) <= k) {
+                k -= fib.get(i);
                 count++;
             }
         }
