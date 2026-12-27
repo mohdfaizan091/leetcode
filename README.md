@@ -206,6 +206,7 @@
 | [1748-sum-of-unique-elements](https://github.com/mohdfaizan091/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mohdfaizan091/leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1816-truncate-sentence](https://github.com/mohdfaizan091/leetcode/tree/main/1816-truncate-sentence/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/mohdfaizan091/leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mohdfaizan091/leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/mohdfaizan091/leetcode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/mohdfaizan091/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -304,6 +305,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mohdfaizan091/leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k](https://github.com/mohdfaizan091/leetcode/tree/main/1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/mohdfaizan091/leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/mohdfaizan091/leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/mohdfaizan091/leetcode/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/mohdfaizan091/leetcode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/mohdfaizan091/leetcode/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
@@ -566,6 +568,7 @@
 | [0342-power-of-four](https://github.com/mohdfaizan091/leetcode/tree/main/0342-power-of-four/) | Easy |
 | [0394-decode-string](https://github.com/mohdfaizan091/leetcode/tree/main/0394-decode-string/) | Medium |
 | [0779-k-th-symbol-in-grammar](https://github.com/mohdfaizan091/leetcode/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/mohdfaizan091/leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/mohdfaizan091/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -791,6 +794,7 @@
 | [0867-transpose-matrix](https://github.com/mohdfaizan091/leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/mohdfaizan091/leetcode/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1260-shift-2d-grid](https://github.com/mohdfaizan091/leetcode/tree/main/1260-shift-2d-grid/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/mohdfaizan091/leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/mohdfaizan091/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/mohdfaizan091/leetcode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 ## Combinatorics
@@ -845,6 +849,7 @@
 | [0649-dota2-senate](https://github.com/mohdfaizan091/leetcode/tree/main/0649-dota2-senate/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/mohdfaizan091/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0933-number-of-recent-calls](https://github.com/mohdfaizan091/leetcode/tree/main/0933-number-of-recent-calls/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/mohdfaizan091/leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
