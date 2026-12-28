@@ -220,6 +220,7 @@
 | [2301-match-substring-after-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/mohdfaizan091/leetcode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/mohdfaizan091/leetcode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
+| [2404-most-frequent-even-element](https://github.com/mohdfaizan091/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/mohdfaizan091/leetcode/tree/main/2428-maximum-sum-of-an-hourglass/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mohdfaizan091/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/mohdfaizan091/leetcode/tree/main/2643-row-with-maximum-ones/) | Easy |
@@ -459,6 +460,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/mohdfaizan091/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/mohdfaizan091/leetcode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
+| [2404-most-frequent-even-element](https://github.com/mohdfaizan091/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/mohdfaizan091/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/mohdfaizan091/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Matrix
@@ -869,6 +871,7 @@
 | [1657-determine-if-two-strings-are-close](https://github.com/mohdfaizan091/leetcode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1704-determine-if-string-halves-are-alike](https://github.com/mohdfaizan091/leetcode/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/mohdfaizan091/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [2404-most-frequent-even-element](https://github.com/mohdfaizan091/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
