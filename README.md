@@ -333,6 +333,7 @@
 | [0783-minimum-distance-between-bst-nodes](https://github.com/mohdfaizan091/leetcode/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/mohdfaizan091/leetcode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/mohdfaizan091/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mohdfaizan091/leetcode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mohdfaizan091/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -369,6 +370,7 @@
 | [0783-minimum-distance-between-bst-nodes](https://github.com/mohdfaizan091/leetcode/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/mohdfaizan091/leetcode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/mohdfaizan091/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mohdfaizan091/leetcode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mohdfaizan091/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -397,6 +399,7 @@
 | [0872-leaf-similar-trees](https://github.com/mohdfaizan091/leetcode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/mohdfaizan091/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1020-number-of-enclaves](https://github.com/mohdfaizan091/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mohdfaizan091/leetcode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/mohdfaizan091/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/mohdfaizan091/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/mohdfaizan091/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -623,6 +626,7 @@
 | [0841-keys-and-rooms](https://github.com/mohdfaizan091/leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 | [0994-rotting-oranges](https://github.com/mohdfaizan091/leetcode/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/mohdfaizan091/leetcode/tree/main/1020-number-of-enclaves/) | Medium |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mohdfaizan091/leetcode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/mohdfaizan091/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/mohdfaizan091/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/mohdfaizan091/leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
