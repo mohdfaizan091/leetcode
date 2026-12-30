@@ -65,6 +65,7 @@
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/mohdfaizan091/leetcode/tree/main/1963-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
 | [2047-number-of-valid-words-in-a-sentence](https://github.com/mohdfaizan091/leetcode/tree/main/2047-number-of-valid-words-in-a-sentence/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/mohdfaizan091/leetcode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/mohdfaizan091/leetcode/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3983-subsequence-after-one-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
@@ -466,6 +467,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mohdfaizan091/leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/mohdfaizan091/leetcode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/mohdfaizan091/leetcode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/mohdfaizan091/leetcode/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/mohdfaizan091/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/mohdfaizan091/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/mohdfaizan091/leetcode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
@@ -884,6 +886,7 @@
 | [1657-determine-if-two-strings-are-close](https://github.com/mohdfaizan091/leetcode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1704-determine-if-string-halves-are-alike](https://github.com/mohdfaizan091/leetcode/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/mohdfaizan091/leetcode/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/mohdfaizan091/leetcode/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/mohdfaizan091/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
