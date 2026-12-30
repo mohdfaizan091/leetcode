@@ -1,33 +1,19 @@
 class Solution {
     public int getWinner(int[] arr, int k) {
-        int n = arr.length;
-        if(k > n) {
-            k = n;
-        }
-        System.out.print(k);
-        Queue<Integer> que = new LinkedList<>();
-
-        for(int i=0 ; i<n ; i++) {
-            que.add(arr[i]);
-        }
-
-        int ans = 0;
-        int ele = que.remove();
-
-        while(!que.isEmpty()) {
-
-            if(ans == k) return ele;
-            
-            if(ele > que.element()) {
-                ans++;
-                if(ans == k) return ele;
-                que.add(que.remove());
-            } else {
-                ans = 1;
-                que.add(ele);
-                ele = que.remove();
+        int currWinner=arr[0];
+        int streak=0;
+        for(int i=1;i<arr.length;i++){
+            if(currWinner>arr[i]){
+                streak++;
+            }
+            else{
+                currWinner=arr[i];
+                streak=1;
+            }
+            if(streak==k){
+                return currWinner;
             }
         }
-        return ans;
+        return currWinner;
     }
 }
