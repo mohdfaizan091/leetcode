@@ -198,6 +198,7 @@
 | [1394-find-lucky-integer-in-an-array](https://github.com/mohdfaizan091/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/mohdfaizan091/leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/mohdfaizan091/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1535-find-the-winner-of-an-array-game](https://github.com/mohdfaizan091/leetcode/tree/main/1535-find-the-winner-of-an-array-game/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/mohdfaizan091/leetcode/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1584-min-cost-to-connect-all-points](https://github.com/mohdfaizan091/leetcode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1598-crawler-log-folder](https://github.com/mohdfaizan091/leetcode/tree/main/1598-crawler-log-folder/) | Easy |
@@ -808,6 +809,7 @@
 | [0867-transpose-matrix](https://github.com/mohdfaizan091/leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/mohdfaizan091/leetcode/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1260-shift-2d-grid](https://github.com/mohdfaizan091/leetcode/tree/main/1260-shift-2d-grid/) | Easy |
+| [1535-find-the-winner-of-an-array-game](https://github.com/mohdfaizan091/leetcode/tree/main/1535-find-the-winner-of-an-array-game/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/mohdfaizan091/leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/mohdfaizan091/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/mohdfaizan091/leetcode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
